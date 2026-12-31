@@ -9,6 +9,19 @@ _Every change after the audit (commit 5db4552, verdict B) is recorded here: goal
 - 2026 data (Jan-Oct) is reserved for ONE pre-declared confirmation run, after the improved calibration is frozen. Disclosure: the NESO day-ahead benchmark file already on disk contains 2026 rows; they were loaded in Batch 4 but never used for modelling, and two rows (18 Nov 2026) were printed once while checking the file format.
 - Pre-registration seal: **laptop only** (Dani's choice). Write-ups must state that the protocol's timing cannot be verified by outsiders.
 
+## Stage 25 · 31 Dec 2026 · README wording
+
+- **Goal:** Make the README easier to read for employers. Approved by Dani.
+- **Change:** `README.md` only: simpler opening, the January 2025 chart at the top, plainer
+  "Short answer", and "every change was independently reviewed" changed to "changes and reviews
+  are recorded". The AI note is now Dani's own line: "I use AI coding tools and check the
+  results myself."
+- **Commands:** none. Edited in the GitHub web editor.
+- **Tests:** not run, because no code changed.
+- **Old vs new results:** no results changed.
+- **Failures:** none.
+- **Remaining uncertainty:** none known.
+
 ## Stage 24 · 25 Nov 2026 · CI: macos-latest continue-on-error + timeout
 
 - **Goal:** Prevent a GitHub macOS runner shortage from blocking the green CI tick.
