@@ -14,7 +14,8 @@ _Every change after the audit (commit 5db4552, verdict B) is recorded here: goal
 - **Goal:** Make the README easier to read for employers. Approved by Dani.
 - **Change:** `README.md` only: simpler opening, the January 2025 chart at the top, plainer
   "Short answer", and "every change was independently reviewed" changed to "changes and reviews
-  are recorded".
+  are recorded". The AI note is now Dani's own line: "I use AI coding tools and check the
+  results myself."
 - **Commands:** none. Edited in the GitHub web editor.
 - **Tests:** not run, because no code changed.
 - **Old vs new results:** no results changed.
