@@ -1,13 +1,15 @@
 # Energy Futures 2050
 
-An open, reproducible research prototype asking: **does uncertainty-aware machine
-learning improve electricity flexibility planning compared with conventional forecasting
-and deterministic decisions?** Built in Python using real GB half-hourly demand data
-(2009–2025) and a pre-registered 2026 confirmation run on genuinely unseen data. The
-pipeline covers data acquisition, cleaning, day-ahead demand forecasting, scenario
-simulation against NESO Future Energy Scenarios 2025, and constrained battery scheduling.
-The key experiments (forecast test, battery study, CS-2, CS-3) were pre-registered;
-all are reproducible from one command each. Raw data is not redistributed.
+This project predicts Great Britain's electricity demand a day ahead. It then tests whether knowing how unsure the forecast is helps a battery make better decisions.
+
+![One week in January 2025: real demand, the forecast and its prediction ranges](docs/figures/b4_week_jan2025_intervals.png)
+
+It's built in Python on real half-hourly demand data from 2009 to 2025, with a final check on 2026 data
+the model had never seen. It covers downloading and cleaning the data, forecasting, future scenarios
+(using NESO Future Energy Scenarios 2025) and battery scheduling.
+
+I wrote down the rules for the key experiments (forecast test, battery study, CS-2, CS-3) before running
+them. Each one can be repeated with a single command. The raw data isn't included here.
 
 ## Results at a glance
 
@@ -21,9 +23,9 @@ all are reproducible from one command each. Raw data is not redistributed.
 | Battery value captured vs perfect foresight | fixed rule **38%** · point LP **61%** · calibrated CVaR **64%** |
 | Is risk-awareness better? | Yes on average cost (exploratory secondary finding); **not for tail risk** (CI includes 0) |
 
-**Short answer:** optimising at all and forecast accuracy matter most. Uncertainty-awareness
-adds a small, consistent average-cost gain that grows when storage is scarce. The headline
-hypothesis is not statistically supported for tail risk with 22 months of data.
+**Short answer:** what helps most is planning the battery at all, and having an accurate forecast. Knowing
+the uncertainty lowers the average cost a little, and more when storage is scarce. With 22 months of data
+I can't show that it lowers the risk of very expensive days.
 
 Full reasoning: [`docs/technical_report.md`](docs/technical_report.md) ·
 Limitations: [`docs/technical_report.md#7-limitations`](docs/technical_report.md)
@@ -95,8 +97,8 @@ are not statistically significant at this sample size. See
 
 ## How this was built
 
-Built with AI coding assistance (Claude Code) under my direction; every change was
-independently reviewed and recorded in `docs/research_changelog.md`.
+Built with AI coding assistance (Claude Code) under my direction; changes and
+reviews are recorded in [`docs/research_changelog.md`](docs/research_changelog.md).
 
 ## Licence
 
