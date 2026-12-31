@@ -97,8 +97,8 @@ are not statistically significant at this sample size. See
 
 ## How this was built
 
-Built with AI coding assistance (Claude Code) under my direction; changes and
-reviews are recorded in [`docs/research_changelog.md`](docs/research_changelog.md).
+I use AI coding tools and check the results myself. Changes and reviews are
+recorded in [`docs/research_changelog.md`](docs/research_changelog.md).
 
 ## Licence
 
